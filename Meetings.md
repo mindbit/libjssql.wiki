@@ -28,6 +28,7 @@ Next meeting: Wednesday, March 26, 2014, 8pm, room EG106a
 ### Tasks
 
 Claudiu: Create plan (include 3-4 milestones) for work.
+
 Claudiu: For the short term:
 * browse source code and documentation
 * setup work environment
@@ -35,4 +36,7 @@ Claudiu: For the short term:
 * get to know JDBC
 * get to know JavaScript
 * get to know SpiderMonkey
+
 Claudiu: Setup architecture until next meeting (Wednesday, March 26, 2014, 8pm)
+
+Claudiu: Setup user scenarios
